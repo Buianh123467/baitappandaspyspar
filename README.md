@@ -1,4 +1,6 @@
 BÁO CÁO BÀI TẬP THỰC HÀNH 
+##VIDEO THỰC HÀNH
+https://drive.google.com/file/d/1fLNsTssOgaP49ogjsoRS-kIVM5EmuUtA/view?usp=drive_link
 
 Bài thực hành tập trung so sánh hiệu năng và kiến trúc giữa Pandas và PySpark trên dữ liệu NYC Taxi.
 
